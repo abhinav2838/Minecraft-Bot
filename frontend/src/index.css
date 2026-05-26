@@ -13,16 +13,6 @@
   background-position: center;
 }
 
-.main::before{
-  content: " ";
-  width: 100vw;
-  height: 100vh;
-  position: absolute;
-  top: 0px;
-  left: 0px;
-  backdrop-filter: brightness(60%);
-}
-
 .logo{
   background-image: url("./assets/logo.png");
   width: 80px;
